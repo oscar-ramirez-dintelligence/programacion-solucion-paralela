@@ -1,0 +1,35 @@
+# 🚀 Suma Paralela de Arreglos - Dependencias del Proyecto
+# Proyecto Académico - Instituto Tecnológico y de Estudios Superiores de Monterrey
+# Estudiante: Oscar Alberto Ramirez Anaya (A01795438)
+# Materia: Cómputo en la Nube
+
+# ===================================================================
+# DEPENDENCIAS PRINCIPALES
+# ===================================================================
+
+# 🎨 Interfaz y Visualización
+rich>=13.7.0                    # Visualización colorida y animaciones en terminal
+
+# 🔢 Computación Numérica
+numpy>=1.24.0                   # Operaciones eficientes con arrays
+
+# 📋 Validación y Configuración  
+pydantic>=2.5.0                 # Validación de datos y configuración type-safe
+typing-extensions>=4.8.0        # Extensiones de typing para Python <3.12
+
+# 💉 Inyección de Dependencias
+dependency-injector>=4.41.0     # Framework de inyección de dependencias
+
+# 📊 Monitoreo del Sistema
+psutil>=5.9.0                   # Información del sistema (CPU, memoria)
+
+# 📝 Logging Estructurado
+structlog>=23.2.0              # Logging estructurado y contextual
+
+# ===================================================================
+# COMPATIBILIDAD
+# ===================================================================
+# Python: >=3.11 (recomendado 3.13)
+# SO: macOS, Linux, Windows (con terminal Unicode)
+# RAM: Mínimo 4GB, recomendado 8GB+
+# CPU: Multi-core para demostración efectiva del paralelismo
